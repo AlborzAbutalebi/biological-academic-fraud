@@ -1,0 +1,5 @@
+https://www.inegi.org.mx/contenidos/programas/ene/2004/microdatos/ene_2004_dbf.zip f0450c4cc8666295d808ccf34791ea20a7c721b8993b99fe62d5c1f3ec7e26dd
+https://www.inegi.org.mx/contenidos/programas/ene/2004/microdatos/ene_2003_dbf.zip 2949bbc72600de4f67c76fbb00e62b196d8adcda0e87717c689062374a3662bd
+https://www.inegi.org.mx/contenidos/programas/ene/2004/microdatos/ene_2002_dbf.zip 469ffc8f1445f6eec61aa6d61f9650c7e44512c1596c1f6e64595db4aa79df69
+https://www.inegi.org.mx/contenidos/programas/ene/2004/microdatos/ene_2001_dbf.zip 1a0f1265023ec802ab7aec374d90a54a69f9c0ead213999bba69fd1290007866
+https://www.inegi.org.mx/contenidos/programas/ene/2004/microdatos/ene_2000_dbf.zip 17c252a6f6f2b8dd22b710994b206acfcf30fc4426080b49ea63f62eea355e5d

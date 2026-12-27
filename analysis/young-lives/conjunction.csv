@@ -1,0 +1,21 @@
+specifications,family,n,minimum_Holm,maximum_Holm,always,ambiguous
+base,total,46,0,9,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | India 2013 PPVT | India 2013 grade | Vietnam 2009 grade | Vietnam 2009 math
+base,growth,15,0,0,,
+base,test,25,0,5,,Ethiopia 2009 PPVT | Ethiopia 2009 read | Ethiopia 2009 write | India 2013 PPVT | Vietnam 2009 math
+base,school,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+base+logit+3nn,total,46,0,6,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | Vietnam 2009 grade
+base+logit+3nn,growth,15,0,0,,
+base+logit+3nn,test,25,0,3,,Ethiopia 2009 PPVT | Ethiopia 2009 read | Ethiopia 2009 write
+base+logit+3nn,school,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+base+logit+3nn+health,total,46,0,4,,Ethiopia 2009 grade | Ethiopia 2009 write | India 2009 grade | Vietnam 2009 grade
+base+logit+3nn+health,growth,15,0,0,,
+base+logit+3nn+health,test,25,0,1,,Ethiopia 2009 write
+base+logit+3nn+health,school,6,4,5,Ethiopia 2009 grade | India 2009 grade | Vietnam 2009 grade | Vietnam 2013 grade,Ethiopia 2013 grade
+base+logit+3nn+health+age9,total,46,0,3,,Ethiopia 2009 grade | Ethiopia 2009 write | India 2009 grade
+base+logit+3nn+health+age9,growth,15,0,0,,
+base+logit+3nn+health+age9,test,25,0,1,,Ethiopia 2009 write
+base+logit+3nn+health+age9,school,6,2,2,Ethiopia 2009 grade | India 2009 grade,
+base+logit+3nn+health+age9+BCG,total,46,0,1,,India 2009 grade
+base+logit+3nn+health+age9+BCG,growth,15,0,0,,
+base+logit+3nn+health+age9+BCG,test,25,0,0,,
+base+logit+3nn+health+age9+BCG,school,6,1,1,India 2009 grade,

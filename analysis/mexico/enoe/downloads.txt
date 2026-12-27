@@ -1,0 +1,16 @@
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2005trim1_csv.zip a9c7823dc60a8ce85478ab115409eeeacd35e6e4aaf604f3c4cbd8c802171a33
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2005trim2_csv.zip b3fcb6dc5c4958d478aab5a89386e32b6246be5bf0f009e5a9606c56b9617ea7
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2005trim3_csv.zip d1284515965637f27897aa4dda33c27627075e07bb80055243e6080a22f531f0
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2005trim4_csv.zip e9d92dfcffdb340dea396e37fe10800e8c415bd7d290ac90eda06ee8f9a25d56
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2006trim1_csv.zip 84fb117f363b76ec5e81eccf3705c7a5302ac1e220c6dd140549958870f27982
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2006trim2_csv.zip 92f5e8fbcea257562fabe4549b23ec0123ecbe026991ff8fb47cec2c0f429956
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2006trim3_csv.zip f3c41f0bd9ef6aa3f50bbe4d4c2be5313a9a565326788b790c1219f943c21107
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2006trim4_csv.zip a2df6e1c9e07daed0078696155c67fb7582d10383a15bf296954b0a1996ce59c
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2007trim1_csv.zip 06817e917bbca7e1966e5c413e217fe4d017aebc67ccf132ff40980513b5f1de
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2007trim2_csv.zip eb22acd8d909c750cbecd14f5b7f0874fd7a8e3708f25fab928d1186da6f1834
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2007trim3_csv.zip ea8205831a66f27f5170661e8189bb6233d8c780119885e6cb5b0d6e3d549d94
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2007trim4_csv.zip 4a4033cffda9ac2af954ec62f6ab7d14c4b2cb363cc1878729f93e96a9de1def
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2008trim1_csv.zip a8a8c1917a5e083bdad9f6ddba29e7d9efd0b21cc8137aad7ed36dd63100ad94
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2008trim2_csv.zip 8f85cf4f0f72db0efb96ea4fcc4a1b000d46f2b221b4ec24dddcec218463ba34
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2008trim3_csv.zip 619f02110bfb0cba8a59ea024b49984b3b26567a16446ecac4e3e4d9398d90ed
+https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/microdatos/2008trim4_csv.zip 35b72aa8a2fac950df803a6295e88afcbe3233be5b4a7b73d6e1d0cfc478b519

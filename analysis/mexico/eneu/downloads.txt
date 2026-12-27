@@ -1,0 +1,11 @@
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1994_dbf.zip 2f44483a1299801a13fa16f66309fcddb8c54d7a0254d34997b8dc27130b95b0
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1995_dbf.zip d2d29d67860c50f29993d3880fa7a42bcc991cf5aaadfcc601eb7faa35ee5869
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1996_dbf.zip 4bcfaddf26fa96f603cb1911a09341d213c6804af69c77df10cfd5a548c15695
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1997_dbf.zip 68b018d73d39a5695f7c37acaf17eb0620a5d8f87ed03c11f6498c5e3e842c92
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1998_dbf.zip 75ab96a21d29bac2455b4b0de4ccc9e9bf8b12f20f27c05323a81da531cae00d
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_1999_dbf.zip d561fa9a1542df9488f0560b5da705d60b9855bdc4a261f38358a90a72dd7163
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_2000_dbf.zip a855f1dbff601b5707a39641665a6ecd9f0d35ac6f9d4b239e69dd9d94a9fd8a
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_2001_dbf.zip 4123eb145006db4c1700131a566b0c76527c20368965fd936849fdd99c708125
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_2002_dbf.zip ada0cb0ce7b11585662ce7986f3a295629a338236b1f472426f68c58a6c610d3
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_2003_dbf.zip f12c8b398033f2e3f55751b649e5cd8cea0a43e4d935840fe25c6c9adc9458bb
+https://www.inegi.org.mx/contenidos/programas/eneu/2004/microdatos/eneu_2004_dbf.zip 0e97f29c100a0cbc5812d1975406a794e4493f0ab3240757f5dfe1b8939531f9

@@ -1,0 +1,41 @@
+inputs,family,method,n,minimum_rejections,maximum_rejections,always,ambiguous
+table,total,raw,46,21,24,Ethiopia 2009 EGRA | Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | Ethiopia 2013 grade | India 2009 EGRA | India 2009 grade | India 2013 English | India 2013 PPVT | India 2013 grade | Vietnam 2009 BMIZ | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 WAZ | Vietnam 2009 grade | Vietnam 2009 math | Vietnam 2009 write | Vietnam 2013 BMIZ | Vietnam 2013 grade,India 2009 HAZ | India 2009 write | Vietnam 2013 PPVT
+table,total,bonf,46,0,9,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | India 2013 PPVT | India 2013 grade | Vietnam 2009 grade | Vietnam 2009 math
+table,total,holm,46,0,9,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | India 2013 PPVT | India 2013 grade | Vietnam 2009 grade | Vietnam 2009 math
+table,total,BH,46,17,17,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | Ethiopia 2013 grade | India 2009 EGRA | India 2009 grade | India 2013 English | India 2013 PPVT | India 2013 grade | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 WAZ | Vietnam 2009 grade | Vietnam 2009 math | Vietnam 2013 grade,
+table,total,BY,46,0,9,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | India 2013 PPVT | India 2013 grade | Vietnam 2009 grade | Vietnam 2009 math
+table,growth,raw,15,3,4,Vietnam 2009 BMIZ | Vietnam 2009 WAZ | Vietnam 2013 BMIZ,India 2009 HAZ
+table,growth,bonf,15,0,0,,
+table,growth,holm,15,0,0,,
+table,growth,BH,15,0,0,,
+table,growth,BY,15,0,0,,
+table,test,raw,25,12,14,Ethiopia 2009 EGRA | Ethiopia 2009 PPVT | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2013 English | India 2013 PPVT | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math | Vietnam 2009 write,India 2009 write | Vietnam 2013 PPVT
+table,test,bonf,25,0,5,,Ethiopia 2009 PPVT | Ethiopia 2009 read | Ethiopia 2009 write | India 2013 PPVT | Vietnam 2009 math
+table,test,holm,25,0,5,,Ethiopia 2009 PPVT | Ethiopia 2009 read | Ethiopia 2009 write | India 2013 PPVT | Vietnam 2009 math
+table,test,BH,25,10,10,Ethiopia 2009 PPVT | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2013 English | India 2013 PPVT | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math,
+table,test,BY,25,0,10,,Ethiopia 2009 PPVT | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2013 English | India 2013 PPVT | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math
+table,school,raw,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table,school,bonf,6,4,6,Ethiopia 2009 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade,Ethiopia 2013 grade | Vietnam 2013 grade
+table,school,holm,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table,school,BH,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table,school,BY,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table+text,total,raw,46,24,24,Ethiopia 2009 EGRA | Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | Ethiopia 2013 grade | India 2009 EGRA | India 2009 HAZ | India 2009 grade | India 2009 write | India 2013 English | India 2013 PPVT | India 2013 grade | Vietnam 2009 BMIZ | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 WAZ | Vietnam 2009 grade | Vietnam 2009 math | Vietnam 2009 write | Vietnam 2013 BMIZ | Vietnam 2013 PPVT | Vietnam 2013 grade,
+table+text,total,bonf,46,4,9,Ethiopia 2009 PPVT | India 2009 grade | India 2013 PPVT | Vietnam 2009 grade,Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2013 grade | Vietnam 2009 math
+table+text,total,holm,46,4,9,Ethiopia 2009 PPVT | India 2009 grade | India 2013 PPVT | Vietnam 2009 grade,Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2013 grade | Vietnam 2009 math
+table+text,total,BH,46,17,17,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | Ethiopia 2013 grade | India 2009 EGRA | India 2009 grade | India 2013 English | India 2013 PPVT | India 2013 grade | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 WAZ | Vietnam 2009 grade | Vietnam 2009 math | Vietnam 2013 grade,
+table+text,total,BY,46,0,9,,Ethiopia 2009 PPVT | Ethiopia 2009 grade | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 grade | India 2013 PPVT | India 2013 grade | Vietnam 2009 grade | Vietnam 2009 math
+table+text,growth,raw,15,4,4,India 2009 HAZ | Vietnam 2009 BMIZ | Vietnam 2009 WAZ | Vietnam 2013 BMIZ,
+table+text,growth,bonf,15,0,0,,
+table+text,growth,holm,15,0,0,,
+table+text,growth,BH,15,0,0,,
+table+text,growth,BY,15,0,0,,
+table+text,test,raw,25,14,14,Ethiopia 2009 EGRA | Ethiopia 2009 PPVT | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2009 write | India 2013 English | India 2013 PPVT | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math | Vietnam 2009 write | Vietnam 2013 PPVT,
+table+text,test,bonf,25,2,5,Ethiopia 2009 PPVT | India 2013 PPVT,Ethiopia 2009 read | Ethiopia 2009 write | Vietnam 2009 math
+table+text,test,holm,25,2,5,Ethiopia 2009 PPVT | India 2013 PPVT,Ethiopia 2009 read | Ethiopia 2009 write | Vietnam 2009 math
+table+text,test,BH,25,10,10,Ethiopia 2009 PPVT | Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2013 English | India 2013 PPVT | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math,
+table+text,test,BY,25,2,10,Ethiopia 2009 PPVT | India 2013 PPVT,Ethiopia 2009 math | Ethiopia 2009 read | Ethiopia 2009 write | India 2009 EGRA | India 2013 English | Vietnam 2009 EGRA | Vietnam 2009 PPVT | Vietnam 2009 math
+table+text,school,raw,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table+text,school,bonf,6,4,6,Ethiopia 2009 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade,Ethiopia 2013 grade | Vietnam 2013 grade
+table+text,school,holm,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table+text,school,BH,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
+table+text,school,BY,6,6,6,Ethiopia 2009 grade | Ethiopia 2013 grade | India 2009 grade | India 2013 grade | Vietnam 2009 grade | Vietnam 2013 grade,
