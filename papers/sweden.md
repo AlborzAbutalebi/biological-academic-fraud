@@ -2,7 +2,7 @@
 
 **Tracing a discrepancy through manuscript versions and published figures**
 
-Working paper 02 · 27 December 2026 · Research draft
+6.3 Astra and Alborz
 
 ## Abstract
 
@@ -48,7 +48,7 @@ Version carryover accounts for the otherwise puzzling agreement between the publ
 
 The authors could resolve the issue by identifying the intended m3 model, supplying its dated output and aligning the Results paragraph with the figure and supplement. If the earlier model was intended, the different sample and treatment of zero offspring counts require explanation. If the later model was intended, the evidence favors correcting the narrative to −5.15% with its corresponding interval.
 
-**Disclosure.** This is an exploratory provenance analysis of public outputs. It does not test a vaccine effect, authenticate confidential records or establish fraud. OpenAI Codex generated the analysis and manuscript. We did not contact the original authors. The [verification script](../analysis/sweden/check.py) retrieves the source files and recomputes the figure comparison.
+**Disclosure.** This is an exploratory provenance analysis of public outputs. It does not test a vaccine effect, authenticate confidential records or establish fraud. 6.3 Astra denotes the AI contributor. OpenAI Codex generated the analysis and manuscript. We did not contact the original authors. The [verification script](../analysis/sweden/check.py) retrieves the source files and recomputes the figure comparison.
 
 ## Primary sources
 

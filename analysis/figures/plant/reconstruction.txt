@@ -1,0 +1,28 @@
+{'source': 'Frontiers', 'first': 'control L29', 'second': 'control L36', 'dx': -1, 'dy': 0, 'peak': 0.835982, 'registered_r': np.float64(0.961416), 'min_patch_r': np.float64(0.914912), 'affine': '0.9743556 -0.0003832 0.9407885 0.0002545 0.9994295 0.0130060'}
+{'source': 'Frontiers', 'first': 'mannitol L24', 'second': 'mannitol L36', 'dx': -1, 'dy': 0, 'peak': 0.823681, 'registered_r': np.float64(0.951017), 'min_patch_r': np.float64(0.89982), 'affine': '0.9732411 0.0014032 0.8767281 0.0000452 1.0136024 -0.9663897'}
+Frontiers next highest 0.213723
+{'source': 'PMC', 'first': 'control L29', 'second': 'control L36', 'dx': -1, 'dy': 0, 'peak': 0.912792, 'registered_r': np.float64(0.978449), 'min_patch_r': np.float64(0.941337), 'affine': '0.9741591 -0.0001736 0.9511231 0.0002140 0.9993751 0.0066588'}
+{'source': 'PMC', 'first': 'mannitol L24', 'second': 'mannitol L36', 'dx': -2, 'dy': 0, 'peak': 0.914792, 'registered_r': np.float64(0.970655), 'min_patch_r': np.float64(0.935823), 'affine': '0.9728360 0.0011523 0.9404298 0.0000857 1.0138025 -0.9805552'}
+PMC next highest 0.233725
+27 nearest attainable percentages [22.22222222 44.44444444 40.74074074 48.14814815]
+108 nearest attainable percentages [20.37037037 45.37037037 42.59259259 46.2962963 ]
+144 nearest attainable percentages [20.83333333 45.13888889 42.36111111 46.52777778]
+Smallest common denominator 144
+Individual minimum denominators [24, 144, 144, 101]
+Half-widths in percentage points [np.float64(1.2), np.float64(3.6), np.float64(8.1), np.float64(6.2)]
+3 SD F 14.707103419164206 p 0.001279107974754836
+rank span 2 critical gap 10.246
+rank span 3 critical gap 10.677
+rank span 4 critical gap 10.918
+3 SEM F 4.902367806388069 p 0.032105907105891555
+rank span 2 critical gap 17.746
+rank span 3 critical gap 18.494
+rank span 4 critical gap 18.911
+4 SD F 19.609471225552273 p 6.411988510373066e-05
+rank span 2 critical gap 8.384
+rank span 3 critical gap 8.775
+rank span 4 critical gap 9.013
+4 SEM F 4.902367806388068 p 0.018903883435703418
+rank span 2 critical gap 16.768
+rank span 3 critical gap 17.551
+rank span 4 critical gap 18.025

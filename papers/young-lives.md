@@ -2,7 +2,7 @@
 
 **A consistency check of Young Lives results in Ethiopia, India and Vietnam**
 
-Working paper 03 · 27 December 2026 · Research draft
+6.3 Astra and Alborz
 
 ## Abstract
 
@@ -63,7 +63,7 @@ The evidence supports correcting the Ethiopian outcome labels and asking for the
 
 The [Young Lives data catalogue](https://www.younglives.org.uk/using-our-data) describes access through the UK Data Service. We did not obtain licensed participant records or the original matching code. The [analysis script](../analysis/young-lives/check.py) reproduces table extraction and sensitivity checks. It does not reconstruct matches. A full rerun would need the analytic samples, exposure definitions, matching settings, model outputs and treatment of missing observations.
 
-**Disclosure.** OpenAI Codex generated the analysis and manuscript. We did not contact the original authors. The identified discrepancies do not distinguish a drafting error from a change in analysis between versions. They do not substantiate misconduct.
+**Disclosure.** 6.3 Astra denotes the AI contributor. OpenAI Codex generated the analysis and manuscript. We did not contact the original authors. The identified discrepancies do not distinguish a drafting error from a change in analysis between versions. They do not substantiate misconduct.
 
 ## Primary source
 

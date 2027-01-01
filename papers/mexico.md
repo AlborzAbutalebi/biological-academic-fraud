@@ -2,7 +2,7 @@
 
 **A replication of educational attainment categories and geographic sensitivity**
 
-Working paper 01 · 27 December 2026 · Research draft
+6.3 Astra and Alborz
 
 ## Abstract
 
@@ -72,7 +72,7 @@ The strongest evidence for a labeling or coding error is the change in which def
 
 A decisive check would compare the outcome-generation commands, per-column denominators and stored coefficient names against the table-export code for A3, A4, A6 and A8–A11. Reporting inference under both geographic groupings and describing the influence of the capital would help readers assess precision.
 
-**Limitations and disclosure.** The analysis used the journal appendix, accessible article excerpts and an earlier full draft. The final main text, original code, unrounded historical rates and frozen analysis samples were unavailable. Educational coding and linkage differ in some samples. We did not reproduce employment or earnings analyses. OpenAI Codex generated the analysis and manuscript. We did not contact the original authors.
+**Limitations and disclosure.** The analysis used the journal appendix, accessible article excerpts and an earlier full draft. The final main text, original code, unrounded historical rates and frozen analysis samples were unavailable. Educational coding and linkage differ in some samples. We did not reproduce employment or earnings analyses. 6.3 Astra denotes the AI contributor. OpenAI Codex generated the analysis and manuscript. We did not contact the original authors.
 
 ## References
 

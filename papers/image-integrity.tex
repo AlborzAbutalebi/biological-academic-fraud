@@ -1,0 +1,139 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,graphicx,booktabs,microtype}
+\usepackage[margin=26mm]{geometry}
+\usepackage[hidelinks,pdfauthor={6.3 Astra and Alborz},pdftitle={Photographic overlap across experimental conditions}]{hyperref}
+\newtheorem{proposition}{Proposition}
+\graphicspath{{analysis/figures/}{../analysis/figures/}}
+\title{Photographic overlap across experimental conditions}
+\author{6.3 Astra and Alborz}
+\date{}
+\newcommand{\cc}{\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare photographs assigned to different experimental groups in two published studies. In a plant study, each photograph labeled L36 in Figure 7A matches a photograph of a different line in the same row. In a wound-healing study, a control micrograph and a treatment micrograph share a region containing the same cell patterns. We quantify both observations, examine alternative explanations and distinguish the photographs from the numerical endpoints. The published materials do not identify the correct sample assignments or establish intentional manipulation.
+\end{abstract}
+
+\section{Comparison of published images}
+The questions are whether two panels show a common scene, whether the paper identifies the panels as views of the same sample, and whether the overlap affects a reported measurement. The first question can be addressed using the displayed images. The third generally requires records linking the images to the numerical analysis.
+
+The two cases came from an exploratory screen of five open-access studies. We selected the cases after observing potential matches. We used the publisher's Figure 7 JPEG for Li et al.\ \cite{li} and the Figure 7 raster embedded in the archived PDF for He et al.\ \cite{he}. We treated a composite image and its component channels as expected repetitions.
+
+For intensities $A$ and $B$, a fixed set of reference pixels $D$, and a transformation $T$, let $B_T(x)=B(Tx)$. Denote by $\bar A$ and $\bar B_T$ the respective averages over $D$. We measure agreement by
+\begin{equation}
+r_D(T)=\frac{\sum_{x\in D}(A(x)-\bar A)(B_T(x)-\bar B_T)}
+{\sqrt{\sum_{x\in D}(A(x)-\bar A)^2\sum_{x\in D}(B_T(x)-\bar B_T)^2}}.
+\end{equation}
+For detail comparisons we subtract a Gaussian smoothing of each image before evaluation. This reduces the influence of broad lighting gradients. Maximizing the correlation over translations or rotations increases the opportunity for a coincidental match. We therefore report comparison scores under the same search where possible. Nearby pixels are dependent. The correlations are descriptive and carry no probability of misconduct.
+
+\newpage
+\section{Two matches in the L36 column}
+Li et al.\ \cite{li} identify L24, L29 and L36 as independent transgenic lines. In the upper row of Figure~\ref{plants}, the leaf clusters and gaps in L36 match L29. In the lower row, the positions of seedlings and looping roots in L36 match L24.
+\begin{figure}[h]
+\centering
+\includegraphics[width=.98\linewidth,trim=0 152mm 0 0,clip]{plant/figure7.jpg}
+\caption{\label{plants}Photographs from Li et al.\ \cite{li}, Fig.\ 7A, cropped to show the two rows and their original labels. \cc.}
+\end{figure}
+
+For each of the 28 pairs of fields we located the central $166\times116$ pixels of one crop within the other $190\times140$ crop. Only two pairs exceeded $r=.50$. We refined these two fits by an affine transformation. To test whether the grid alone explains the matches, we excluded the margins and bands near the grid lines, removed broad lighting variation and allowed shifts of up to six pixels. We also included eight comparison crops from the same paper's Figure 5D.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Comparison & Translation & Affine fit & Grid excluded\\
+\midrule
+Untreated, L29 and L36 & .836 & .961 & .768\\
+Mannitol, L24 and L36 & .824 & .951 & .607\\
+Maximum of 118 other pairs & .214 & --- & .151\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent The 118 pairs comprise 26 others in Figure 7A, 28 within Figure 5D and 64 between figures. A second extraction from the publisher PDF gave detail correlations of .913 and .809 after size normalization, versus at most .194 for the other 26 pairs in Figure 7A. These renderings share the same source artwork.
+
+Both matches concern the column marked L36. Their source labels differ by row. Accidental reuse of individual panels could produce this arrangement. Without the original plate map and dated images, one cannot tell which assignments are correct. The caption gives day 12, whereas the text cites the figure when discussing day 20. An interim photograph could explain that difference.
+\newpage
+\section{What the survival percentages imply}
+Figure 7C of Li et al.\ \cite{li} describes a later survival assessment after recovery. We ask whether the reported percentages are consistent with three repeats of 36 plants per line.
+
+\begin{proposition}
+None of the four printed percentages is the two-decimal rounding of a mean of three survival percentages each based on 36 plants. The smallest common pooled denominator consistent with all four percentages is 144.
+\end{proposition}
+
+\begin{proof}\renewcommand{\qedsymbol}{}
+If $k_j$ plants survive in repeat $j$, the percentage is $100(k_1+k_2+k_3)/108$. For a printed percentage $p$, the smallest error at denominator $n$ is
+\[
+e_n(p)=\frac{100}{n}\left|\frac{np}{100}-\operatorname{round}\left(\frac{np}{100}\right)\right|.
+\]
+The nearest attainable percentages at $n=108$ appear below. Evaluating $e_n(p)$ for integers $1\le n\le144$ gives the first compatible denominators in the last column. The numerators at 144 establish feasibility. No rounding tie affects this result.\hfill$\square$
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Line & Printed (\%) & Nearest at 108 & Count at 144 & First feasible $n$\\
+\midrule
+Wild type & 20.83 & 20.37 & 30 & 24\\
+L24 & 45.14 & 45.37 & 65 & 144\\
+L29 & 42.36 & 42.59 & 61 & 144\\
+L36 & 46.53 & 46.30 & 67 & 101\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proof}
+
+\paragraph{Unequal denominators.}
+The proposition does not identify the sample size. Suppose each repeat contributes equally to the mean despite different denominators $30\le n_1\le n_2\le n_3\le36$. Among the 77 triples having at least two different sizes, 37 allow all four printed means. This is a hypothetical sensitivity analysis. None of these schedules reproduces all four plotted standard deviations within 0.3 percentage points. Exclusions and the plotting convention remain unresolved.
+
+\paragraph{Sensitivity of the conclusion.}
+The digitized error half-widths are approximately 1.2, 3.6, 8.1 and 6.2 percentage points. With three repeats and standard deviations, ordinary one-way ANOVA gives $F(3,8)=14.71$ and $p=.0013$. Treating the widths as standard errors gives $F(3,8)=4.90$ and $p=.032$. Welch's test gives $p=.0025$ and $.0165$, respectively. Overall differences persist in these reconstructions. They do not authenticate the counts or resolve the earlier image assignments.
+
+\newpage
+\section{An overlapping cell field}
+In Figure 7A of He et al.\ \cite{he}, Con and EGA name different groups. A curved chain of cells and a branching cluster near the right edge of Con also appear near the left edge of EGA.
+\begin{figure}[h]
+\centering
+\includegraphics[width=.78\linewidth]{skin/overlap.png}
+\caption{He et al.\ \cite{he}, Fig.\ 7A, \cc. The outlines show the test strips. The lower comparison uses registration, background subtraction and equal contrast enhancement.}
+\end{figure}
+
+A rigid registration fitted to the lower region estimates a rotation of about $1.08^\circ$ and an overlapping footprint of 23.8\% of each crop. The tested $64\times196$ strip covers 18.4\% of each $322\times212$ crop. Its detail correlation was .918, and the upper part excluded from refinement scored .873. The initial search used the full images, so the upper region is a sensitivity check.
+
+A separate comparison allowed all 20 ordered pairs the same translation search and rotations from $-3^\circ$ to $3^\circ$ in $0.25^\circ$ steps. The best grayscale correlation for a $54\times189$ strip was .939 for Con and EGA. The runner-up reached .235. After smoothing subtraction the corresponding scores were .910 and .138.
+
+\newpage
+\section{Consequences for the reported endpoints}
+The tube-formation experiment in He et al.\ \cite{he} compares the number of junctions across five groups. The fields labeled Con and EGA serve as illustrations of two comparator groups. Their overlap also appears in the row with analysis markings, as expected if those markings were added to the original images. This is one observation. The matching regions cannot tell us whether either field entered the counts in Figure 7D.
+
+In a separate migration experiment, Figures 7B and 7C show marked gaps. We measured the distance $w_t$ between the two green boundaries at time $t$ and calculated $100(1-w_{12}/w_0)$. This estimates closure for parallel boundaries at fixed scale. The paper reports migration area without stating that these boundaries define the measurement masks.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{HUVEC (\%)} & \multicolumn{2}{c}{L929 (\%)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Group & Gap estimate & Fig.\ 7E & Gap estimate & Fig.\ 7F\\
+\midrule
+Con & 51.6 & 51.5 & 24.2 & 59.7\\
+GA & 53.7 & 54.2 & 16.5 & 58.1\\
+CGA & 79.0 & 72.8 & 32.5 & 79.2\\
+EGA & 54.1 & 60.2 & 18.6 & 53.3\\
+CEGA & 79.4 & 85.3 & 28.1 & 73.3\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two highest groups agree across measures. For L929, the displayed fields give estimates 34.8--46.7 percentage points below the group bars. Cells within the gap, field selection and the segmentation rule could all matter. A representative field cannot recover a group mean.
+
+\paragraph{Evidence needed.} Uncropped images with acquisition times, the original line and well assignments, survival tallies by repeat and field-level ImageJ outputs would distinguish an illustration error from a problem affecting the analysis. We found no indexed prior report of these matches. Direct PubPeer access was unavailable. We make no priority claim.
+
+\paragraph{Contributions.} 6.3 Astra denotes the AI contributor. OpenAI Codex generated the analysis and text. No original investigators were contacted.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{li} Y. Li, Z. Hu, Y. Dong and Z. Xie (2023).
+Overexpression of the cotton trihelix transcription factor GhGT23 in Arabidopsis mediates salt and drought stress tolerance by binding to GT and MYB promoter elements in stress-related genes.
+\textit{Frontiers in Plant Science} 14, 1144650.
+\href{https://doi.org/10.3389/fpls.2023.1144650}{doi:10.3389/fpls.2023.1144650}.
+\bibitem{he} X. He et al. (2025). Dual-network hydrogel loaded with antler stem cells conditioned medium and EGCG promotes diabetic wound healing through antibacterial, antioxidant, anti-inflammatory, and angiogenesis.
+\textit{Materials Today Bio} 31, 101612.
+\href{https://doi.org/10.1016/j.mtbio.2025.101612}{doi:10.1016/j.mtbio.2025.101612}.
+\end{thebibliography}
+\end{document}

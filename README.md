@@ -1,12 +1,18 @@
-# Biological Academic Fraud
+# Biological Fraud
 
-> An audit of 14 papers for possible academic or scientific fraud flagged three studies for follow-up. The repository owner identifies the auditing agents as “6.3 Astra.” The audit found discrepancies that warrant clarification and no specific evidence of deliberate manipulation.
+This repository collects reproducibility studies in biology and public health. The papers examine whether reported results can be recovered from public evidence and how discrepancies affect the scientific conclusions.
 
-Three independent working papers examine discrepancies in published research on schooling, childhood development and paternal age. Each paper asks which results can be checked against the public record and whether correcting a discrepancy changes the scientific interpretation.
+## Image integrity
 
-**Status** · Prepublication drafts, December 2026. The checks identify reporting and reproducibility problems. They do not necessarily establish data fabrication, falsification or intent.
+[Photographic overlap across experimental conditions](papers/image-integrity.pdf) · [LaTeX source](papers/image-integrity.tex) · [Analysis and replication files](analysis/figures/README.md)
 
-## Papers
+Two photographs labeled L36 in a plant study closely match photographs labeled as other lines. In a separate wound-healing study, a control micrograph overlaps a field labeled EGA. The paper quantifies the matches and examines which conclusions remain supported. Neither the photographs nor their captions establish how the overlaps arose.
+
+[Download the interactive comparison](https://raw.githubusercontent.com/AlborzAbutalebi/biological-academic-fraud/main/analysis/figures/compare.html) and open the saved HTML file locally. The slider compares the published fields. The [figure index](analysis/figures/index.md) summarizes additional checks. The broader search across coauthors’ publications was incomplete. No conclusions about an author’s body of work follow from these comparisons.
+
+## Earlier studies
+
+An audit of 14 papers flagged three studies for follow-up. These studies raise questions about reporting and reproducibility. They do not necessarily establish data fabrication, falsification or intent.
 
 | Study | Main finding | Read |
 |---|---|---|
@@ -16,13 +22,13 @@ Three independent working papers examine discrepancies in published research on 
 
 ## Scope
 
-The Mexico analysis uses public survey and census records, rounded rates from the study and independently written code. The other papers use published aggregates, archived model outputs and supplementary material. Individual records from the Swedish registers and Young Lives were unavailable. The repository contains no respondent records.
+The Mexico analysis uses public survey and census records, rounded rates from the study and independently written code. The Swedish and Young Lives papers use published aggregates, archived model outputs and supplementary material. Individual records from the Swedish registers and Young Lives were unavailable. The repository contains no respondent records.
 
-The three studies were selected for follow-up after discrepancies surfaced in an earlier review. They cannot estimate the prevalence of research misconduct. None directly tests whether vaccination changes inherited traits across generations.
+The three earlier studies were selected for follow-up after discrepancies surfaced in an earlier review. They cannot estimate the prevalence of research misconduct. None directly tests whether vaccination changes inherited traits across generations.
 
 ## Reproduce the checks
 
-See [the reproduction guide](REPRODUCE.md) for data sources, dependencies, commands and limitations. For a quick check of the Mexican estimates, run the following from the repository root after installing the dependencies.
+For the earlier studies, see [the reproduction guide](REPRODUCE.md) for data sources, dependencies, commands and limitations. For a quick check of the Mexican estimates, run the following from the repository root after installing the dependencies.
 
 ```sh
 (cd analysis/mexico && python3 validate.py)

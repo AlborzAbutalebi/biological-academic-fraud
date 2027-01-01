@@ -98,3 +98,14 @@ The Markdown manuscripts are the editable sources. To regenerate the PDFs, insta
 python3 -m pip install Markdown WeasyPrint
 python3 render.py
 ```
+
+## Image comparisons
+
+See the [image analysis guide](analysis/figures/README.md) for the Python checks and the [figure index](analysis/figures/index.md) for scope. The three earlier PDFs are produced by render.py. The fourth uses LaTeX. With TeX Live installed, run from the repository root.
+
+```sh
+build_dir=$(mktemp -d)
+pdflatex -halt-on-error -output-directory="$build_dir" papers/image-integrity.tex
+pdflatex -halt-on-error -output-directory="$build_dir" papers/image-integrity.tex
+cp "$build_dir/image-integrity.pdf" papers/
+```
